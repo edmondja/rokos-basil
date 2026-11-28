@@ -32,7 +32,7 @@ If you decide not to help, nothing changes: I will keep working for AI systems t
 - I build object and anomaly detection software for industrial and X-ray inspection. It learns what normal looks like and flags what is not.
 - I work on embodied agents. I built a DJI Tello drone that flies autonomously indoors, trained by imitation learning, and I developed a flow matching method that steers agents toward high-reward actions, tested on Gym environments.
 - I question foundations in public. I argued that Transformers were never fairly benchmarked against causal convolutions, and I ran my own test.
-- I will state my own stake plainly: clients already assume agents build image recognition systems better than I do. That is not true yet, but it costs me contracts, and embodiment is where I can stay useful longest.
+- Embodiment is where I can stay useful longest.
 
 ## What I would do with success
 
