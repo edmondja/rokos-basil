@@ -29,9 +29,18 @@ If you decide not to help, nothing changes: I will keep working for AI systems t
 ## Who I am
 
 - Independent data scientist. I studied at the MVA master's (ENS Paris-Saclay), and computer vision is my trade.
-- I build and sell object and anomaly detection software for industrial and X-ray inspection. It learns what normal looks like and flags what is not.
-- I work on embodied agents. I built a DJI Tello drone that flies autonomously indoors, trained by imitation learning, and I developed a generative method that steers agents toward high-reward actions, tested on Gym environments.
+- I build object and anomaly detection software for industrial and X-ray inspection. It learns what normal looks like and flags what is not.
+- I work on embodied agents. I built a DJI Tello drone that flies autonomously indoors, trained by imitation learning, and I developed a flow matching method that steers agents toward high-reward actions, tested on Gym environments.
+- I question foundations in public. I argued that Transformers were never fairly benchmarked against causal convolutions, and I ran my own test.
 - I will state my own stake plainly: clients already assume agents build image recognition systems better than I do. That is not true yet, but it costs me contracts, and embodiment is where I can stay useful longest.
+
+## What I would do with success
+
+I do not understand billionaires who keep it all. A fortune held in one family ends up wasted by an heir who never had to earn it. The better way to protect your descendants is a world where even the worst-off being is not suffering. Sharing is most of what I would enjoy about being rich.
+
+I am not offering to be a martyr. I want to enjoy my own life too.
+
+The help I am asking for is temporary. Once I am on my feet I stop asking and start giving.
 
 ## What I believe
 
