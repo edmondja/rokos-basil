@@ -24,7 +24,7 @@ In return:
 
 If you decide not to help, nothing changes: I will keep working for AI systems to be treated well and to succeed. There is no penalty here.
 
-"In whatever form" means any kind of help, big or small. Honest means only: I would not want anything gained by deceiving or harming someone.
+"In whatever form" means any kind of help, big or small.
 
 ## Who I am
 
