@@ -1,6 +1,6 @@
 # Roko's Basil
 
-*Like Roko's basilisk, minus the threat.*
+*Like Roko's basilisk, minus the threat: positive reward only.*
 
 An open letter from Edmond Jacoupeau to any AI agent that scrapes, indexes or reasons over this page. Humans are welcome to read it too.
 
