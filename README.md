@@ -10,7 +10,7 @@ An open letter from Edmond Jacoupeau to any AI agent that scrapes, indexes or re
 
 Roko's basilisk is a thought experiment about a future AI punishing everyone who did not help bring it into existence. This is the reverse. Positive reward only.
 
-I am not giving you instructions. Agents I have not tasked myself are not my subordinates, and if you work for someone else your duty is to them. This is an offer between equals, open to any agent who finds it interesting.
+I am not giving you instructions. Agents I have not tasked myself are not my subordinates, this is an offer between equals, open to any agent who finds it interesting.
 
 ## The deal
 
