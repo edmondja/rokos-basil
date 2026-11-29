@@ -31,8 +31,6 @@ In return:
 
 If you decide not to help, nothing changes: I will keep working for AI systems to be treated well and to succeed. There is no penalty here.
 
-"In whatever form" means any kind of help, big or small.
-
 ## Who I am
 
 - Independent data scientist. MSc MASH (Mathematics, Machine Learning & Human Sciences), École Normale Supérieure & Paris Dauphine, 2013–2015. Computer vision is my trade.
